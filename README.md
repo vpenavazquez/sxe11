@@ -39,16 +39,11 @@ impuestos
 
 IBAN creado
 
-
-
-Diseño de factura
-
-
 ![img_9.png](src/imagenes/img_9.png)
 
 Mostrar todas las funciones contables
 
-# Importacion
+# EJERCICIO 3. IMPORTACIÓN guarda en datos/importacion los ficheros tal como los importaste. En el README, el orden de carga, los errores que encontraste en los datos y cómo los resolviste, y capturas de las listas de contactos y productos ya cargadas, de una categoría con sus cuentas y de un producto con sus impuestos y su proveedor.
 
 ![img_10.png](src/imagenes/img_10.png)
 
@@ -64,7 +59,7 @@ errores
 
 errores corregidos
 
-![img_15.png](src/imagenes/img_15.png)
+![img_43.png](src/imagenes/img_43.png)
 
 todo importado
 
@@ -141,6 +136,10 @@ Primero cree un backup por si acaso
 
 factura
 
+![img_41.png](src/imagenes/img_41.png)
+
+factura con recargo de equivalencia
+
 ![img_35.png](src/imagenes/img_35.png)
 
 impuesto del 0% porque es portugues
@@ -154,6 +153,10 @@ diferentes impuestos
 
 factura de proveedor
 
+![img_42.png](src/imagenes/img_42.png)
+
+Facturas de proveedores con referencia y numeros correctos
+
 ![img_38.png](src/imagenes/img_38.png)
 
 factura proveedor irpf 19%
@@ -162,7 +165,35 @@ factura proveedor irpf 19%
 
 factura proveedor irpf 15%
 
+
+## Ejercicio 6 Tabla
+
+| Modelo | Filas en la hoja | Registros en Odoo | Diferencia y causa |
+| :--- | :--- | :--- | :--- |
+| Clientes | 8| 8| Sin Diferencia|
+| Proveedores | 5| 5| Sin Diferencia|
+| Personas de contacto | 12| 12| Sin Diferencia|
+| Productos | 14| 14| Sin Diferencia|
+| Facturas emitidas | 13| 6| Productos agrupados en una sola factura|
+| Facturas recibidas | 8| 5| Productos agrupados en una sola factura|
+
+
+## Ejercicio 7 modulo
+
 ![img_40.png](src/imagenes/img_40.png)
 
 modulo adicional tareas
+
+Elijo este modulo proyectos porque me parecia que funcionaba mejor para la organizacion de tareas en la empresa
+
+
+
+## Declaracion de la IA e incidencias
+
+No he usado ia pero si la ayuda de mis compañeros Josue y Gabriela.
+
+Incidencias: he tenido incidencias de exportar mal contactos e importarlos mal, problema con los numeros de las facturas, problemas de duplicado de contactos, problema de exportacion de la gestoria
+
+
+
 
